@@ -30,7 +30,7 @@ def get_basic_table_details(cursor):
     cursor.execute("""SELECT
             c.table_name,
             c.column_name,
-            c.data_type
+            c.udt_name
         FROM
             information_schema.columns c
         WHERE
